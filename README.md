@@ -18,7 +18,7 @@ Réalisé par **Sara Ouada**
 
 ```
 damna/        site du projet Damna (HTML, CSS, JavaScript) avec la démo « salle de contrôle »
-portfolio/    portfolio personnel (sprint board, podium de projets, contact)
+portfolio/    portfolio personnel (à propos, projets, parcours, compétences, contact)
 cv/           CV en HTML et en PDF
 projet/       dossier en 7 étapes (version complète et version courte de 2 pages), en Markdown et en PDF
 ```
