@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sara Ouada · Tech Lead junior</title>
+<meta name="description" content="Portfolio de Sara Ouada, étudiante en E-Business à l'ESSECT, fondatrice de Podium et future Tech Lead.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Martian+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="start" id="start" aria-hidden="true">
+  <div class="lights"><i></i><i></i><i></i></div>
+  <p class="call" id="call">À vos marques…</p>
+  <div class="lanes-bg"><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="progress" aria-hidden="true"><i id="prog"></i></div>
+
+<header class="nav">
+  <a href="#top" class="logo" aria-label="Accueil"><span>S</span><span>O</span></a>
+  <nav aria-label="Sections">
+    <a href="#methode">Méthode</a><a href="#podium">Projets</a><a href="#sprint">Sprint</a><a href="#piste">Parcours</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="pill" href="assets/CV_Sara_Ouada.pdf" download>CV ↓</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-text">
+    <p class="mono kicker"><span class="dot"></span> Étudiante en E-Business · ESSECT · Tunis</p>
+    <h1 class="stretch" aria-label="Sara Ouada"><span class="row" data-word="SARA"></span><span class="row blue" data-word="OUADA"></span></h1>
+    <p class="role"><b>Tech Lead junior</b> · Fondatrice de Podium</p>
+    <p class="lead">Je comprends un besoin, je choisis la solution technique et je guide une équipe pour la livrer. J'ai conçu et développé mes propres sites web en <b>JavaScript, Python et HTML</b>.</p>
+    <div class="cta">
+      <a class="btn solid" href="#podium">Voir les projets</a>
+      <a class="btn" href="#contact">Me contacter</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="frame"><img src="assets/sara.webp" srcset="assets/sara-sm.webp 320w, assets/sara.webp 640w" sizes="(max-width:800px) 70vw, 420px" alt="Portrait de Sara Ouada" width="640" height="640"></div>
+    <span class="float f1">RIASEC · ISR</span>
+    <span class="float f2">FR · AR · EN · C1</span>
+    <span class="float f3">Lead ★</span>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+
+<section id="methode" class="method">
+  <p class="mono kicker">01 · Ma méthode de Tech Lead</p>
+  <h2>Trois verbes, <em>dans cet ordre.</em></h2>
+  <div class="steps">
+    <article class="step reveal"><span class="num">01</span><h3>Comprendre</h3><p>Écouter le besoin réel, poser les bonnes questions, reformuler avant d'écrire une ligne de code.</p><div class="mini"><i style="--w:92%"></i></div></article>
+    <article class="step reveal"><span class="num">02</span><h3>Choisir</h3><p>Comparer les options, choisir la solution technique la plus simple qui répond au besoin, et l'expliquer à l'équipe.</p><div class="mini"><i style="--w:78%"></i></div></article>
+    <article class="step reveal"><span class="num">03</span><h3>Livrer</h3><p>Découper le travail, répartir les tâches, suivre l'avancement et livrer quelque chose qui fonctionne.</p><div class="mini"><i style="--w:86%"></i></div></article>
+  </div>
+</section>
+
+<section id="podium" class="podium-sec">
+  <p class="mono kicker">02 · Projets</p>
+  <h2>Mon <em>podium</em> de projets.</h2>
+  <div class="podium">
+    <article class="place p2 reveal" tabindex="0">
+      <div class="shot shot-podium" aria-hidden="true">
+        <div class="ring"><svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="16" pathLength="100"/><circle class="v" cx="21" cy="21" r="16" pathLength="100"/></svg><b>1 840<small>kcal</small></b></div>
+        <div class="sp-list"><span>⚽ Match · samedi 18h</span><span>🏋️ Programme fitness</span><span>📰 Actus sport</span></div>
+      </div>
+      <div class="info"><span class="tag">Fondatrice</span><h3>Podium</h3><p>Plateforme sportive : suivi des calories, actualités sportives, programmes de fitness et réservation de matchs.</p><p class="tech">JavaScript · HTML · Python</p></div>
+      <div class="block"><span>2</span></div>
+    </article>
+    <article class="place p1 reveal" tabindex="0">
+      <div class="shot shot-damna" aria-hidden="true">
+        <div class="radar"><i></i><i></i><i></i><span class="d d1"></span><span class="d d2"></span><span class="d d3"></span><span class="d d4 off"></span><span class="d d5"></span></div>
+        <b class="drop">O−</b>
+      </div>
+      <div class="info"><span class="tag hot">Projet Marketing Digital &amp; IA · 2026</span><h3>Damna</h3><p>Don de sang en urgence : l'IA recommande les donneurs compatibles, éligibles et proches, et le centre de transfusion valide chaque demande.</p><p class="tech">IA de recommandation · prévision · détection d'anomalies</p><a class="go" href="https://damna.vercel.app" target="_blank" rel="noopener">Voir la démo ↗</a></div>
+      <div class="block"><span>1</span></div>
+    </article>
+    <article class="place p3 reveal" tabindex="0">
+      <div class="shot shot-media" aria-hidden="true">
+        <div class="shelf"><i style="--h:78%;--c:#2340FF"></i><i style="--h:92%;--c:#FF6A1F"></i><i style="--h:70%;--c:#121318"></i><i style="--h:86%;--c:#9AA6FF"></i><i style="--h:64%;--c:#FF6A1F"></i><i style="--h:95%;--c:#2340FF"></i><i style="--h:74%;--c:#121318"></i></div>
+        <div class="search">Rechercher un livre…</div>
+      </div>
+      <div class="info"><span class="tag">Application web</span><h3>Médiathèque</h3><p>Application web de gestion des livres d'une médiathèque.</p><p class="tech">Gestion de données · interface web</p></div>
+      <div class="block"><span>3</span></div>
+    </article>
+  </div>
+</section>
+
+<section id="sprint" class="sprint">
+  <div class="sprint-head">
+    <div>
+      <p class="mono kicker">03 · Atelier interactif</p>
+      <h2>Mène le sprint <em>comme une Tech Lead.</em></h2>
+      <p class="sub">Glisse les tâches d'une colonne à l'autre (ou touche une carte pour l'avancer). Exemple : la démo du projet Damna.</p>
+    </div>
+    <div class="burn"><span class="mono">Avancement</span><b id="pct">0%</b><div class="bar"><i id="bar"></i></div><button class="mini-btn" id="shuffle" type="button">Réinitialiser</button></div>
+  </div>
+  <div class="board" id="board">
+    <div class="col" data-col="todo"><h4>À faire <span></span></h4><div class="drop"></div></div>
+    <div class="col" data-col="doing"><h4>En cours <span></span></h4><div class="drop"></div></div>
+    <div class="col" data-col="review"><h4>Revue <span></span></h4><div class="drop"></div></div>
+    <div class="col" data-col="done"><h4>Livré <span></span></h4><div class="drop"></div></div>
+  </div>
+  <p class="done-msg" id="doneMsg" hidden>Sprint livré. Démo prête pour le jury ✓</p>
+</section>
+
+<section id="piste" class="track-sec">
+  <p class="mono kicker">04 · Parcours</p>
+  <h2>Sur la <em>piste.</em></h2>
+  <div class="lanes" id="lanes">
+    <div class="lane reveal"><span class="ln">1</span><div class="run"><span class="yr">2026 – 2027</span><h3>Licence 2, spécialisation E-Business</h3><p>ESSECT, Tunis.</p></div></div>
+    <div class="lane reveal"><span class="ln">2</span><div class="run"><span class="yr">2024 – 2026</span><h3>Emplois étudiants et petite activité entrepreneuriale</h3><p>Revente de vêtements, sacs, parfums et accessoires de beauté en France. Contact direct avec les clients et réalisation de plusieurs ventes.</p></div></div>
+    <div class="lane reveal"><span class="ln">3</span><div class="run"><span class="yr">2024 – 2025</span><h3>Chef de la commission Intérêt Public · Interact Club Tunis Golfe</h3><p>Responsable de la commission d'intérêt public pendant le mi-mandat 2024 – 2025. Membre actif du club depuis 2023.</p></div></div>
+    <div class="lane reveal"><span class="ln">4</span><div class="run"><span class="yr">Bac</span><h3>Baccalauréat scientifique</h3><p>Mention Bien.</p></div></div>
+    <span class="runner" id="runner" aria-hidden="true"></span>
+  </div>
+</section>
+
+<section id="stack" class="stack">
+  <p class="mono kicker">05 · Stack &amp; atouts</p>
+  <h2>Ce que j'apporte <em>à l'équipe.</em></h2>
+  <div class="grid">
+    <article class="card reveal"><h3>Langages</h3><div class="chips"><span>Python</span><span>Java</span><span>JavaScript</span><span>C</span><span>HTML5</span><span>CSS</span></div></article>
+    <article class="card reveal"><h3>Données</h3><div class="chips"><span>SQL</span><span>Power BI</span><span>Excel</span></div></article>
+    <article class="card reveal"><h3>Outils</h3><div class="chips"><span>GitHub</span><span>Microsoft Office</span><span>Adobe Premiere Pro</span><span>Outils d'IA</span></div></article>
+    <article class="card dark reveal"><h3>Savoir-être</h3><div class="chips"><span>Leadership</span><span>Esprit compétitif</span><span>Ambition</span><span>Aisance à l'oral</span></div></article>
+    <article class="card reveal"><h3>Langues</h3>
+      <div class="lang"><span>Français</span><i data-l="5"></i><b>C1</b></div>
+      <div class="lang"><span>Arabe</span><i data-l="5"></i><b>C1</b></div>
+      <div class="lang"><span>Anglais</span><i data-l="5"></i><b>C1</b></div>
+      <div class="lang"><span>Espagnol</span><i data-l="1"></i><b>A1</b></div>
+    </article>
+    <article class="card certs reveal"><h3>Certifications</h3>
+      <div class="badge"><span class="seal">PIX</span><p><b>PIX</b><small>Compétences numériques</small></p></div>
+      <div class="badge"><span class="seal ai">AI</span><p><b>Claude AI Fluency</b><small>Anthropic</small></p></div>
+    </article>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <p class="mono kicker">06 · Contact</p>
+  <h2 class="big">On lance <em>le prochain projet ?</em></h2>
+  <div class="contact-row">
+    <button class="mail" id="copyMail" type="button" data-mail="sarraouada6@gmail.com">sarraouada6@gmail.com <span>copier</span></button>
+    <a class="btn solid" href="mailto:sarraouada6@gmail.com">Écrire un e-mail</a>
+    <a class="btn" href="tel:+21699774715">+216 99 774 715</a>
+    <a class="btn" href="assets/CV_Sara_Ouada.pdf" download>Télécharger le CV</a>
+  </div>
+  <p class="mono small">Tunis, Tunisie · LinkedIn : Sara Ouada</p>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Sara Ouada</span><span class="mono">Comprendre · Choisir · Livrer</span>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="main.js"></script>
+</body>
+</html>

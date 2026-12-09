@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV · Sara Ouada</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --ink: #121318; --cobalt: #2340FF; --tang: #FF6A1F; --paper: #F5F1E8; --card: #FFFDF8; --muted: #6A6A72; --line: #DCD5C6; }
+body { width: 210mm; height: 297mm; font: 8.8pt/1.42 'Segoe UI', Arial, sans-serif; color: var(--ink); background: var(--paper); overflow: hidden; position: relative; }
+.cond { font-family: Bahnschrift, 'Arial Narrow', sans-serif; font-stretch: condensed; }
+header { display: grid; grid-template-columns: 40mm 1fr; gap: 9mm; padding: 11mm 14mm 0; align-items: end; }
+.ph { position: relative; width: 36mm; height: 40mm; }
+.ph::before { content: ""; position: absolute; left: 4mm; top: 4mm; right: -4mm; bottom: -4mm; background: var(--tang); }
+.ph img { position: relative; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; filter: saturate(1.05); border: 1.2mm solid var(--ink); }
+.kicker { font: 600 8pt Bahnschrift, sans-serif; letter-spacing: 2.4pt; text-transform: uppercase; color: var(--cobalt); }
+h1 { font: 700 42pt/.86 Bahnschrift, sans-serif; font-stretch: condensed; letter-spacing: -1pt; text-transform: uppercase; margin: 2mm 0 3mm; }
+h1 span { color: var(--cobalt); }
+.role { display: flex; gap: 3mm; align-items: center; font-size: 9.6pt; }
+.role b { background: var(--ink); color: var(--paper); font: 600 9pt Bahnschrift, sans-serif; letter-spacing: 1pt; text-transform: uppercase; padding: 1.2mm 3mm; }
+.strip { margin: 6.5mm 14mm 0; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; border-top: .5mm solid var(--ink); border-bottom: .5mm solid var(--ink); padding: 2.4mm 0; font-size: 8.5pt; }
+.strip span::before { content: "■ "; color: var(--tang); font-size: 6pt; vertical-align: 1pt; }
+main { display: grid; grid-template-columns: 1fr 62mm; gap: 8mm; padding: 3mm 14mm 0; }
+h2 { display: flex; align-items: baseline; gap: 2.5mm; font: 700 12.5pt Bahnschrift, sans-serif; font-stretch: condensed; text-transform: uppercase; letter-spacing: .6pt; margin: 3.4mm 0 1.6mm; }
+h2 i { font-style: normal; font-size: 8pt; color: #fff; background: var(--cobalt); padding: .4mm 1.6mm; letter-spacing: 0; }
+h2::after { content: ""; flex: 1; height: .35mm; background: var(--line); transform: translateY(-1mm); }
+.profile { font-size: 9pt; }
+.profile b { color: var(--cobalt); }
+.item { margin-bottom: 2mm; }
+.item h3 { display: flex; justify-content: space-between; gap: 4mm; font: 600 9.4pt 'Segoe UI', sans-serif; }
+.item h3 em { font: 600 8.4pt Bahnschrift, sans-serif; font-style: normal; color: var(--tang); white-space: nowrap; }
+.item .sub { color: var(--muted); font-size: 8.4pt; }
+.item ul { margin: .8mm 0 0 4mm; }
+.item li { margin-bottom: .3mm; }
+.item li::marker { color: var(--tang); }
+.feat { background: var(--card); border: .45mm solid var(--ink); box-shadow: 1.6mm 1.6mm 0 var(--cobalt); padding: 2.2mm 3mm; margin: 1mm 1.6mm 3mm 0; }
+.feat .tag { display: inline-block; font: 600 7pt Bahnschrift, sans-serif; letter-spacing: 1.2pt; text-transform: uppercase; color: #fff; background: var(--tang); padding: .3mm 1.8mm; margin-bottom: 1mm; }
+aside { background: var(--ink); color: #E9E6DD; padding: 2mm 5mm 4mm; margin-top: 3.4mm; position: relative; height: 222mm; }
+aside h2 { color: #fff; margin-top: 3.4mm; }
+aside h2::after { background: #3A3B44; }
+aside h2 i { background: var(--tang); }
+.k { font: 600 7pt Bahnschrift, sans-serif; letter-spacing: 1.6pt; text-transform: uppercase; color: #9A98A2; margin: 1.6mm 0 1mm; }
+.chips { display: flex; flex-wrap: wrap; gap: 1.1mm; }
+.chips span { border: .3mm solid #4A4B55; padding: .3mm 1.8mm; font-size: 8pt; }
+.chips.hi span { border-color: var(--cobalt); background: var(--cobalt); color: #fff; }
+.lang { display: grid; grid-template-columns: 17mm 1fr 7mm; gap: 2mm; align-items: center; font-size: 8.4pt; margin-bottom: 1.2mm; }
+.lang .bar { display: grid; grid-template-columns: repeat(6, 1fr); gap: .6mm; }
+.lang .bar i { height: 2mm; background: #33343C; }
+.lang .bar i.on { background: var(--tang); }
+.lang b { font: 600 8pt Bahnschrift, sans-serif; text-align: right; }
+.cert { display: flex; gap: 2mm; align-items: center; margin-bottom: 1.4mm; font-size: 8.6pt; }
+.cert::before { content: "✓"; display: grid; place-items: center; width: 4.4mm; height: 4.4mm; border-radius: 50%; background: var(--tang); color: var(--ink); font-size: 7pt; font-weight: 700; flex: none; }
+.links { margin-top: 3mm; font-size: 8.2pt; line-height: 1.6; }
+.links b { color: var(--tang); font-weight: 600; }
+.podium { position: absolute; right: 5mm; bottom: 5mm; display: flex; align-items: flex-end; gap: 1mm; }
+.podium i { display: grid; place-items: start center; width: 7mm; background: var(--ink); color: var(--paper); font: 700 7pt Bahnschrift, sans-serif; padding-top: .6mm; }
+.podium i:nth-child(1) { height: 7mm; } .podium i:nth-child(2) { height: 11mm; background: var(--cobalt); } .podium i:nth-child(3) { height: 5mm; background: var(--tang); }
+.foot { margin-top: 3mm; font: 600 7.4pt Bahnschrift, sans-serif; letter-spacing: 1.6pt; text-transform: uppercase; color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="ph"><img src="photo.jpg" alt="Sara Ouada"></div>
+  <div>
+    <p class="kicker">Curriculum vitae · 2026</p>
+    <h1>Sara<br><span>Ouada</span></h1>
+    <p class="role"><b>Tech Lead junior</b> Étudiante en E-Business · Fondatrice de Podium</p>
+  </div>
+</header>
+
+<div class="strip"><span>sarraouada6@gmail.com</span><span>+216 99 774 715</span><span>Tunis, Tunisie</span><span>LinkedIn : Sara Ouada</span></div>
+
+<main>
+  <section>
+    <h2><i>01</i>Profil</h2>
+    <p class="profile">Étudiante en 2e année d'E-Business à l'ESSECT, j'ai conçu et développé mes propres sites web (Podium, gestion de médiathèque) en JavaScript, Python et HTML. Profil <b>Investigateur, Social et Réaliste</b> (RIASEC : ISR), leader naturelle à l'aise à l'oral, je vise le rôle de <b>Tech Lead</b> : comprendre un besoin, choisir la solution technique et guider une équipe pour la livrer.</p>
+
+    <h2><i>02</i>Projets</h2>
+    <div class="feat item">
+      <span class="tag">Projet Marketing Digital &amp; IA</span>
+      <h3>Damna · don de sang en urgence <em>2026</em></h3>
+      <p class="sub">Démo en ligne : damna.vercel.app</p>
+      <ul><li>Conception d'une plateforme qui recommande les donneurs compatibles et éligibles les plus proches, avec validation par le centre de transfusion.</li><li>Approche IA : recommandation des donneurs, prévision des pénuries par groupe sanguin, détection des fausses demandes.</li></ul>
+    </div>
+    <div class="item">
+      <h3>Fondatrice, Podium <em>Site dédié au sport</em></h3>
+      <ul><li>Conception et développement d'une plateforme sportive : suivi des calories, actualités sportives, programmes de fitness et réservation de matchs.</li><li>Technologies : JavaScript, HTML, Python.</li></ul>
+    </div>
+    <div class="item">
+      <h3>Site de gestion de livres pour une médiathèque</h3>
+      <ul><li>Réalisation d'une application web de gestion des livres d'une médiathèque.</li></ul>
+    </div>
+
+    <h2><i>03</i>Expériences</h2>
+    <div class="item">
+      <h3>Chef de la commission Intérêt Public, Interact Club Tunis Golfe <em>2024 – 2025</em></h3>
+      <p class="sub">Mi-mandat 2024 – 2025 · membre du club depuis 2023</p>
+      <ul><li>Responsable de la commission d'intérêt public pendant le mi-mandat 2024 – 2025.</li><li>Membre actif du club depuis 2023.</li></ul>
+    </div>
+    <div class="item">
+      <h3>Emplois étudiants et petite activité entrepreneuriale <em>2024 – 2026</em></h3>
+      <ul><li>Revente de vêtements, sacs, parfums et accessoires de beauté en France.</li><li>Contact direct avec les clients et réalisation de plusieurs ventes.</li></ul>
+    </div>
+
+    <h2><i>04</i>Formation</h2>
+    <div class="item">
+      <h3>Licence 2, spécialisation E-Business <em>2026 – 2027</em></h3>
+      <p class="sub">ESSECT, Tunis</p>
+    </div>
+    <div class="item">
+      <h3>Baccalauréat scientifique</h3>
+      <p class="sub">Mention Bien</p>
+    </div>
+    <p class="foot">Comprendre · Choisir · Livrer</p>
+  </section>
+
+  <aside>
+    <h2><i>05</i>Compétences</h2>
+    <p class="k">Langages</p>
+    <div class="chips hi"><span>Python</span><span>Java</span><span>JavaScript</span><span>C</span><span>HTML5</span><span>CSS</span></div>
+    <p class="k">Données</p>
+    <div class="chips"><span>SQL</span><span>Power BI</span><span>Excel</span></div>
+    <p class="k">Outils</p>
+    <div class="chips"><span>GitHub</span><span>Microsoft Office</span><span>Adobe Premiere Pro</span><span>Outils d'IA</span></div>
+    <p class="k">Savoir-être</p>
+    <div class="chips"><span>Leadership</span><span>Esprit compétitif</span><span>Ambition</span><span>Aisance à l'oral</span></div>
+
+    <h2><i>06</i>Langues</h2>
+    <div class="lang"><span>Français</span><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>C1</b></div>
+    <div class="lang"><span>Arabe</span><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>C1</b></div>
+    <div class="lang"><span>Anglais</span><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span><b>C1</b></div>
+    <div class="lang"><span>Espagnol</span><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span><b>A1</b></div>
+
+    <h2><i>07</i>Certifications</h2>
+    <p class="cert">PIX</p>
+    <p class="cert">Claude AI Fluency</p>
+
+    <p class="links"><b>Portfolio</b><br>sara-ouada.vercel.app<br><b>Projet Damna</b><br>damna.vercel.app</p>
+    <div class="podium" aria-hidden="true"><i>2</i><i>1</i><i>3</i></div>
+  </aside>
+</main>
+</body>
+</html>
