@@ -4,186 +4,239 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sara Ouada · Tech Lead junior</title>
-<meta name="description" content="Portfolio de Sara Ouada, étudiante en E-Business à l'ESSECT et fondatrice de Podium : développement web, data et gestion de projet technique.">
+<meta name="description" content="Portfolio de Sara Ouada, étudiante en E-Business à l'ESSECT Tunis : développement web, conduite de projet et leadership. Fondatrice de Podium.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
 <header class="nav" id="nav">
-  <div class="wrap nav-in">
-    <a href="#accueil" class="logo"><span>SO</span>Sara Ouada</a>
-    <nav id="menu">
-      <a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a>
-    </nav>
-    <a href="#contact" class="btn dark sm">Me contacter</a>
-    <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
-  </div>
+  <a class="logo" href="#top" aria-label="Accueil"><span>SO</span>sara.ouada</a>
+  <nav id="menu" aria-label="Navigation principale">
+    <a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#atelier">Atelier</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a>
+  </nav>
+  <a class="btn btn-volt sm" href="#contact">Me contacter</a>
+  <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
 </header>
 
-<main>
-  <section class="hero" id="accueil">
-    <div class="blob b1" aria-hidden="true"></div><div class="blob b2" aria-hidden="true"></div>
-    <div class="wrap hero-in">
-      <div class="hero-txt">
-        <p class="pill up"><i></i>Étudiante E-Business · ESSECT Tunis</p>
-        <h1 class="up">Sara Ouada</h1>
-        <p class="title up">Tech Lead <span>junior</span></p>
-        <p class="lead up">Je comprends un besoin, je choisis la solution technique adaptée et je guide une équipe jusqu'à la livraison. Fondatrice de <b>Podium</b>, j'ai conçu et développé mes propres sites web.</p>
-        <div class="cta up">
-          <a href="#projets" class="btn primary">Voir mes projets</a>
-          <a href="assets/CV_Sara_Ouada.pdf" class="btn ghost" download>Télécharger le CV</a>
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="mono kicker"><span class="dot"></span> Étudiante E-Business · ESSECT Tunis · ouverte aux stages</p>
+        <h1 class="split" data-split>Sara<br><em>Ouada</em></h1>
+        <p class="role mono">// Tech Lead junior</p>
+        <p class="lead">Je transforme un besoin en <span class="rotator" id="rotator">site web</span><br>et je guide l'équipe jusqu'à la livraison.</p>
+        <div class="hero-cta">
+          <a class="btn btn-volt magnetic" href="#projets">Voir mes projets</a>
+          <a class="btn btn-line magnetic" href="assets/CV_Sara_Ouada.pdf" download>Télécharger mon CV ↓</a>
         </div>
       </div>
-      <div class="hero-vis up">
-        <div class="frame"><img src="assets/sara.webp" width="640" height="640" alt="Portrait de Sara Ouada"></div>
-        <div class="float f1"><b>Fondatrice</b><span>Podium · plateforme sportive</span></div>
-        <div class="float f2"><b>Chef de commission</b><span>Interact Club Tunis Golfe</span></div>
+      <div class="hero-visual">
+        <div class="photo"><img src="assets/sara.webp" srcset="assets/sara-sm.webp 320w, assets/sara.webp 640w" sizes="(max-width:800px) 70vw, 380px" alt="Portrait de Sara Ouada" width="640" height="640"></div>
+        <div class="podium" aria-hidden="true">
+          <div class="p2"><b>2</b><span>Choisir</span></div>
+          <div class="p1"><b>1</b><span>Comprendre</span></div>
+          <div class="p3"><b>3</b><span>Livrer</span></div>
+        </div>
+        <div class="window float" aria-hidden="true">
+          <div class="wbar"><i></i><i></i><i></i><span>sprint.js</span></div>
+          <pre><code id="heroCode"></code></pre>
+        </div>
+        <div class="badge-f" aria-hidden="true"><b>Fondatrice</b><span>Podium</span></div>
       </div>
     </div>
-    <div class="wrap stats">
-      <div><b>3</b><span>projets web conçus et développés</span></div>
-      <div><b>2023</b><span>membre actif de l'Interact Club depuis cette année</span></div>
-      <div><b>4</b><span>langues : français, arabe, anglais, espagnol</span></div>
-      <div><b>ISR</b><span>profil RIASEC : Investigateur, Social, Réaliste</span></div>
-    </div>
+    <a class="scroll-hint mono" href="#apropos">défiler ↓</a>
   </section>
 
-  <section class="section" id="apropos">
-    <div class="wrap about">
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>JavaScript</span><b>●</b><span>Python</span><b>●</b><span>HTML &amp; CSS</span><b>●</b><span>SQL</span><b>●</b><span>Power BI</span><b>●</b><span>GitHub</span><b>●</b><span>Leadership</span><b>●</b><span>Conduite de projet</span><b>●</b><span>Prise de parole</span><b>●</b>
+    <span>JavaScript</span><b>●</b><span>Python</span><b>●</b><span>HTML &amp; CSS</span><b>●</b><span>SQL</span><b>●</b><span>Power BI</span><b>●</b><span>GitHub</span><b>●</b><span>Leadership</span><b>●</b><span>Conduite de projet</span><b>●</b><span>Prise de parole</span><b>●</b>
+  </div></div>
+
+  <!-- ABOUT -->
+  <section id="apropos" class="section">
+    <div class="wrap two">
       <div class="reveal">
-        <p class="eyebrow">À propos</p>
-        <h2>Du besoin<br>à la <span class="hl">livraison</span>.</h2>
+        <p class="mono label">01 · À propos</p>
+        <h2>Entre le besoin<br>et le code, <em>je fais le lien.</em></h2>
       </div>
       <div class="reveal">
-        <p class="body">Étudiante en 2<sup>e</sup> année d'E-Business à l'ESSECT, j'ai conçu et développé mes propres sites web en JavaScript, Python et HTML. Leader naturelle et à l'aise à l'oral, je vise le rôle de <b>Tech Lead</b> : faire le lien entre le besoin, la technique et l'équipe.</p>
-        <ol class="method">
-          <li><span>01</span><div><b>Comprendre</b><p>Écouter le besoin réel et le reformuler avant d'écrire une ligne de code.</p></div></li>
-          <li><span>02</span><div><b>Choisir</b><p>Comparer les options et retenir la solution la plus simple qui répond au besoin.</p></div></li>
-          <li><span>03</span><div><b>Livrer</b><p>Découper le travail, répartir les tâches, suivre l'avancement et livrer.</p></div></li>
-        </ol>
+        <p class="big">Étudiante en 2<sup>e</sup> année d'E-Business à l'ESSECT, j'ai conçu et développé mes propres sites web en <b>JavaScript</b>, <b>Python</b> et <b>HTML</b>. Leader naturelle et à l'aise à l'oral, je vise le rôle de <b>Tech Lead</b>.</p>
+        <p>Comprendre ce que veut l'utilisateur, choisir la solution la plus simple qui y répond, répartir le travail et livrer : c'est ce que j'aime faire, en équipe.</p>
+        <div class="stats">
+          <div><strong data-count="3">3</strong><span>projets web conçus et développés</span></div>
+          <div><strong data-count="4">4</strong><span>langues : français, arabe, anglais, espagnol</span></div>
+          <div><strong>ISR</strong><span>profil RIASEC : Investigateur, Social, Réaliste</span></div>
+        </div>
       </div>
     </div>
+    <ol class="wrap method reveal">
+      <li><span class="mono">01</span><h3>Comprendre</h3><p>Écouter le besoin réel et le reformuler avant d'écrire une ligne de code.</p></li>
+      <li><span class="mono">02</span><h3>Choisir</h3><p>Comparer les options et retenir la solution la plus simple qui répond au besoin.</p></li>
+      <li><span class="mono">03</span><h3>Livrer</h3><p>Découper le travail, répartir les tâches, suivre l'avancement et livrer.</p></li>
+    </ol>
   </section>
 
-  <section class="section tint" id="projets">
+  <!-- PROJECTS -->
+  <section id="projets" class="section dark">
     <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Projets</p>
-        <h2>Ce que j'ai <span class="hl">construit</span>.</h2>
-      </div>
+      <p class="mono label reveal">02 · Projets</p>
+      <h2 class="reveal">Ce que j'ai <em>construit.</em></h2>
 
       <article class="feature reveal">
-        <a class="shot" href="https://damna.vercel.app" target="_blank" rel="noopener" aria-label="Ouvrir le site Damna">
-          <div class="bar"><i></i><i></i><i></i><span>damna.vercel.app</span></div>
-          <img src="assets/damna-shot.webp" width="1200" height="750" alt="Page d'accueil du site Damna" loading="lazy">
-        </a>
-        <div class="feature-txt">
-          <p class="tag">Projet Marketing Digital &amp; IA · 2026</p>
-          <h3>Damna <small>دمنا · « notre sang »</small></h3>
-          <p>Système de demande de sang en urgence pour la Tunisie : le centre de transfusion valide chaque demande, puis l'IA classe les donneurs compatibles, éligibles et proches. Seuls les plus pertinents sont prévenus.</p>
-          <ul class="points">
-            <li>Démo interactive : carte, classement des donneurs, alertes par vagues</li>
-            <li>IA de recommandation, prévision des pénuries, détection des fausses demandes</li>
-            <li>Dossier complet en 7 étapes</li>
-          </ul>
-          <a class="btn primary sm" href="https://damna.vercel.app" target="_blank" rel="noopener">Voir le projet ↗</a>
+        <div class="feature-text">
+          <span class="badge">Projet phare · Marketing Digital &amp; IA</span>
+          <h3>Damna <span class="ar" lang="ar">دمنا</span></h3>
+          <p class="mono sub">« notre sang » · le bon donneur, au bon moment</p>
+          <p>Un système de <b>demande de sang en urgence</b> pour la Tunisie : le centre de transfusion valide chaque demande, puis l'IA classe les donneurs <b>compatibles, éligibles et proches</b>. Seuls les plus pertinents sont prévenus, par vagues.</p>
+          <ul class="ticks"><li>IA : recommandation, prévision des pénuries, détection des fausses demandes</li><li>Site de présentation + démo interactive (carte, classement, alertes)</li><li>Les 7 étapes du projet, de l'idée aux enjeux éthiques</li></ul>
+          <a class="btn btn-volt magnetic" href="https://damna.vercel.app" target="_blank" rel="noopener">Ouvrir la démo ↗</a>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="ph-head"><b>Damna</b><span>validée ✓</span></div>
+            <div class="ph-req"><span class="grp">O−</span><div><b>3 poches</b><small>Hôpital · urgence</small></div></div>
+            <p class="ph-t mono">donneurs prévenus</p>
+            <div class="ph-don d1"><i>O−</i><div><b>Donneur 1</b><small>2,1 km · éligible</small></div><em class="ok">confirmé</em></div>
+            <div class="ph-don d2"><i>O−</i><div><b>Donneur 2</b><small>3,4 km · éligible</small></div><em class="ok">confirmé</em></div>
+            <div class="ph-don d3"><i>O−</i><div><b>Donneur 3</b><small>4,0 km · éligible</small></div><em class="wait">en route</em></div>
+            <div class="ph-bar"><span></span></div>
+            <div class="ph-done">Besoin couvert · alertes arrêtées</div>
+          </div>
         </div>
       </article>
 
       <div class="cards">
-        <article class="card reveal">
-          <div class="mock podium" aria-hidden="true">
-            <div class="m-top"><b>Podium</b><span></span><span></span><span></span></div>
-            <div class="m-grid">
-              <div class="m-k"><small>Calories</small><b>1 840</b><i style="--w:72%"></i></div>
-              <div class="m-k"><small>Match</small><b>Sam. 18 h</b><i style="--w:40%"></i></div>
-              <div class="m-row"><span></span><span></span><span></span></div>
+        <article class="card reveal tilt">
+          <div class="cover cover-podium" aria-hidden="true">
+            <div class="cp-top"><b>Podium</b><span>● live</span></div>
+            <div class="cp-grid">
+              <div><small>Calories</small><b>1 840</b><i style="--w:72%"></i></div>
+              <div><small>Prochain match</small><b>Sam. 18 h</b><i style="--w:45%"></i></div>
             </div>
+            <div class="cp-steps"><span style="--h:60%">2</span><span style="--h:90%">1</span><span style="--h:45%">3</span></div>
           </div>
-          <p class="tag">Fondatrice · Projet personnel</p>
+          <p class="mono tag">Fondatrice · JavaScript · HTML · Python</p>
           <h3>Podium</h3>
-          <p>Plateforme sportive : suivi des calories, actualités sportives, programmes de fitness et réservation de matchs.</p>
-          <ul class="chips"><li>JavaScript</li><li>HTML</li><li>Python</li></ul>
+          <p>Plateforme sportive que j'ai fondée : suivi des calories, actualités sportives, programmes de fitness et réservation de matchs.</p>
         </article>
-        <article class="card reveal">
-          <div class="mock media" aria-hidden="true">
-            <div class="m-top"><b>Médiathèque</b><span class="search"></span></div>
-            <div class="books"><i style="--h:70%"></i><i style="--h:88%"></i><i style="--h:62%"></i><i style="--h:94%"></i><i style="--h:76%"></i><i style="--h:84%"></i><i style="--h:66%"></i></div>
+        <article class="card reveal tilt">
+          <div class="cover cover-books" aria-hidden="true">
+            <div class="cb-search mono">rechercher un livre…</div>
+            <div class="shelf"><i style="--h:70%"></i><i style="--h:88%"></i><i style="--h:62%"></i><i style="--h:94%"></i><i style="--h:76%"></i><i style="--h:84%"></i><i style="--h:66%"></i><i style="--h:80%"></i></div>
           </div>
-          <p class="tag">Application web</p>
+          <p class="mono tag">Application web · données</p>
           <h3>Gestion de médiathèque</h3>
           <p>Application web de gestion des livres d'une médiathèque : ajout, recherche et suivi des ouvrages.</p>
-          <ul class="chips"><li>Gestion de données</li><li>Interface web</li></ul>
+        </article>
+        <article class="card reveal tilt">
+          <div class="cover cover-shop" aria-hidden="true">
+            <div class="msg in">Bonjour, le sac est encore dispo ?</div>
+            <div class="msg out">Oui ! Je vous l'envoie aujourd'hui.</div>
+            <div class="sold mono">✓ vendu</div>
+          </div>
+          <p class="mono tag">Entrepreneuriat · relation client</p>
+          <h3>Petite activité de revente</h3>
+          <p>Revente de vêtements, sacs, parfums et accessoires de beauté en France : contact direct avec les clients et plusieurs ventes réalisées.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section" id="parcours">
+  <!-- ATELIER -->
+  <section id="atelier" class="section">
     <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Parcours</p>
-        <h2>Expériences &amp; <span class="hl">formation</span>.</h2>
+      <p class="mono label reveal">03 · Atelier</p>
+      <h2 class="reveal">Du besoin à la solution, <em>en direct.</em></h2>
+      <p class="intro reveal">Le rôle d'une Tech Lead : partir du besoin et des contraintes pour choisir une solution simple et un plan de livraison. Choisissez un projet et ses contraintes ; la fiche technique se met à jour.</p>
+      <div class="lab reveal">
+        <form class="lab-controls" onsubmit="return false">
+          <p class="lab-t mono">1 · Le besoin</p>
+          <div class="needs" id="needs">
+            <button type="button" data-n="vitrine" class="on">Site vitrine</button>
+            <button type="button" data-n="sport">Plateforme sportive</button>
+            <button type="button" data-n="boutique">Boutique en ligne</button>
+          </div>
+          <p class="lab-t mono">2 · Les contraintes</p>
+          <label class="check"><input type="checkbox" id="cDelai"> Délai court (2 semaines)</label>
+          <label class="check"><input type="checkbox" id="cDebut"> Équipe débutante</label>
+          <label class="check"><input type="checkbox" id="cUsers"> Beaucoup d'utilisateurs</label>
+          <label class="check"><input type="checkbox" id="cData"> Tableau de bord de données</label>
+          <label class="team">Taille de l'équipe : <b id="teamV">3</b><input type="range" id="team" min="2" max="6" value="3"></label>
+        </form>
+        <pre class="lab-code" aria-label="Fiche technique générée"><code id="lCode"></code></pre>
+        <div class="lab-plan">
+          <p class="lab-t mono">3 · Le plan de livraison</p>
+          <ol class="sprints" id="sprints"></ol>
+          <p class="mono risk" id="risk"></p>
+        </div>
       </div>
-      <ol class="timeline">
-        <li class="reveal"><time>2026 – 2027</time><div><h3>Licence 2, spécialisation E-Business</h3><p class="org">ESSECT, Tunis</p></div></li>
-        <li class="reveal"><time>2024 – 2026</time><div><h3>Emplois étudiants et petite activité entrepreneuriale</h3><p class="org">France</p><p>Revente de vêtements, sacs, parfums et accessoires de beauté. Contact direct avec les clients et réalisation de plusieurs ventes.</p></div></li>
-        <li class="reveal"><time>2024 – 2025</time><div><h3>Chef de la commission Intérêt Public</h3><p class="org">Interact Club Tunis Golfe</p><p>Responsable de la commission d'intérêt public pendant le mi-mandat 2024 – 2025. Membre actif du club depuis 2023.</p></div></li>
-        <li class="reveal"><time>Bac</time><div><h3>Baccalauréat scientifique</h3><p class="org">Mention Bien</p></div></li>
+    </div>
+  </section>
+
+  <!-- PARCOURS -->
+  <section id="parcours" class="section tint">
+    <div class="wrap">
+      <p class="mono label reveal">04 · Parcours</p>
+      <h2 class="reveal">Expériences &amp; <em>formation.</em></h2>
+      <ol class="path">
+        <li class="reveal"><span class="mono y">2026 – 2027</span><div><h3>Licence 2, spécialisation E-Business</h3><p>ESSECT, Tunis</p></div></li>
+        <li class="reveal"><span class="mono y">2024 – 2026</span><div><h3>Emplois étudiants et petite activité entrepreneuriale</h3><p>France · revente de vêtements, sacs, parfums et accessoires de beauté, contact direct avec les clients.</p></div></li>
+        <li class="reveal"><span class="mono y">2024 – 2025</span><div><h3>Chef de la commission Intérêt Public</h3><p>Interact Club Tunis Golfe · mi-mandat 2024 – 2025 · membre actif depuis 2023.</p></div></li>
+        <li class="reveal"><span class="mono y">Bac</span><div><h3>Baccalauréat scientifique</h3><p>Mention Bien</p></div></li>
       </ol>
     </div>
   </section>
 
-  <section class="section tint" id="competences">
+  <!-- COMPÉTENCES -->
+  <section id="competences" class="section">
     <div class="wrap">
-      <div class="head reveal">
-        <p class="eyebrow">Compétences</p>
-        <h2>Ma <span class="hl">boîte à outils</span>.</h2>
+      <p class="mono label reveal">05 · Compétences</p>
+      <h2 class="reveal">Ma boîte <em>à outils.</em></h2>
+      <div class="skills reveal">
+        <div class="skill-col"><p class="mono label">Langages</p><ul class="chips"><li>Python</li><li>Java</li><li>JavaScript</li><li>C</li><li>HTML5</li><li>CSS</li></ul></div>
+        <div class="skill-col"><p class="mono label">Données &amp; outils</p><ul class="chips red"><li>SQL</li><li>Power BI</li><li>Excel</li><li>GitHub</li><li>Microsoft Office</li><li>Adobe Premiere Pro</li><li>Outils d'IA</li></ul></div>
+        <div class="skill-col"><p class="mono label">Savoir-être</p><ul class="chips volt"><li>Leadership</li><li>Esprit compétitif</li><li>Ambition</li><li>Aisance à l'oral</li></ul></div>
       </div>
-      <div class="skills">
-        <article class="reveal"><h3>Langages</h3><ul class="chips"><li>Python</li><li>Java</li><li>JavaScript</li><li>C</li><li>HTML5</li><li>CSS</li></ul></article>
-        <article class="reveal"><h3>Données</h3><ul class="chips"><li>SQL</li><li>Power BI</li><li>Excel</li></ul></article>
-        <article class="reveal"><h3>Outils</h3><ul class="chips"><li>GitHub</li><li>Microsoft Office</li><li>Adobe Premiere Pro</li><li>Outils d'IA</li></ul></article>
-        <article class="reveal"><h3>Savoir-être</h3><ul class="chips soft"><li>Leadership</li><li>Esprit compétitif</li><li>Ambition</li><li>Aisance à l'oral</li></ul></article>
-        <article class="reveal langs"><h3>Langues</h3>
-          <div class="lg"><span>Français</span><i><b style="--v:85%"></b></i><em>C1</em></div>
-          <div class="lg"><span>Arabe</span><i><b style="--v:85%"></b></i><em>C1</em></div>
-          <div class="lg"><span>Anglais</span><i><b style="--v:85%"></b></i><em>C1</em></div>
-          <div class="lg"><span>Espagnol</span><i><b style="--v:20%"></b></i><em>A1</em></div>
-        </article>
-        <article class="reveal"><h3>Certifications</h3>
-          <div class="cert"><span>PIX</span><div><b>PIX</b><p>Compétences numériques</p></div></div>
-          <div class="cert"><span>AI</span><div><b>Claude AI Fluency</b><p>Anthropic</p></div></div>
-        </article>
+      <div class="bottom">
+        <div class="certs">
+          <article class="cert reveal"><span class="mono">Numérique</span><h3>PIX</h3><p>Compétences numériques</p></article>
+          <article class="cert reveal"><span class="mono">Intelligence artificielle</span><h3>Claude AI Fluency</h3><p>Anthropic</p></article>
+        </div>
+        <div class="langs reveal">
+          <p class="mono label">Langues</p>
+          <div class="lang"><b>Français</b><span>C1</span><i style="--v:85%"></i></div>
+          <div class="lang"><b>Arabe</b><span>C1</span><i style="--v:85%"></i></div>
+          <div class="lang"><b>Anglais</b><span>C1</span><i style="--v:85%"></i></div>
+          <div class="lang"><b>Espagnol</b><span>A1</span><i style="--v:20%"></i></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="contact">
+  <!-- CONTACT -->
+  <section id="contact" class="section dark contact">
     <div class="wrap">
-      <div class="contact reveal">
-        <div>
-          <p class="eyebrow light">Contact</p>
-          <h2>Travaillons <span class="hl">ensemble</span>.</h2>
-          <p>Stage, projet web ou travail d'équipe : je suis disponible pour en parler.</p>
-        </div>
-        <div class="c-list">
-          <div class="c-row"><span>E-mail</span><b>sarraouada6@gmail.com</b><button class="copy" id="copy" type="button">Copier</button></div>
-          <div class="c-row"><span>Téléphone</span><a href="tel:+21699774715">+216 99 774 715</a></div>
-          <div class="c-row"><span>Ville</span><b>Tunis, Tunisie</b></div>
-          <div class="c-row"><span>LinkedIn</span><b>Sara Ouada</b></div>
-          <div class="c-btns"><a class="btn light" href="mailto:sarraouada6@gmail.com">Écrire un e-mail</a><a class="btn outline" href="assets/CV_Sara_Ouada.pdf" download>CV (PDF)</a></div>
-        </div>
+      <p class="mono label reveal">06 · Contact</p>
+      <h2 class="huge reveal">Un stage, une équipe,<br><em>un projet à livrer ?</em></h2>
+      <div class="contact-row reveal">
+        <a class="btn btn-volt magnetic" href="mailto:sarraouada6@gmail.com">sarraouada6@gmail.com</a>
+        <button class="btn btn-line" type="button" id="copyMail">Copier l'e-mail</button>
+        <a class="btn btn-line" href="tel:+21699774715">+216 99 774 715</a>
+        <a class="btn btn-red" href="assets/CV_Sara_Ouada.pdf" download>CV en PDF ↓</a>
       </div>
+      <p class="mono where">Tunis, Tunisie</p>
     </div>
   </section>
 </main>
-
-<footer class="foot"><div class="wrap foot-in"><p>© 2026 Sara Ouada</p><p>Comprendre · Choisir · Livrer</p></div></footer>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<footer class="foot mono"><span>© 2026 Sara Ouada</span><span>Comprendre · Choisir · Livrer</span></footer>
+<div class="toast mono" id="toast" role="status"></div>
 <script src="main.js"></script>
 </body>
 </html>
